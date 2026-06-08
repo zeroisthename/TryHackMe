@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "40c3d36a19ca90fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "6e04301743c125d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "66b80f028ba69ee9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tryhackme/Challenges/Basic Pentesting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Basic Pentesting"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8d9abd22a5e135c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "dd7f6b20687a65e2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8386fbedaf994fce",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "66091e0a33c7c742",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "24f4d34c24bdc90d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "fdfb4c2985169ee9",
+    "type": "split",
+    "children": [
+      {
+        "id": "f83007117e92653e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d6c64ffd6540066f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Tryhackme/Challenges/Basic Pentesting.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Basic Pentesting"
+            }
+          },
+          {
+            "id": "73a777acf9c5caed",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Tryhackme/Challenges/Basic Pentesting.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Basic Pentesting"
+            }
+          },
+          {
+            "id": "041d0f632d958d35",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6f5c519005cd3414",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "be6b7feae6427dce",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Tryhackme/Challenges/Basic Pentesting.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Basic Pentesting"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "66b80f028ba69ee9",
+  "lastOpenFiles": [
+    "Tryhackme/Challenges - Labs - CTFs.md",
+    "Tryhackme/Skills - Tools.md",
+    "Tryhackme/Challenges/Basic Pentesting.md",
+    "Tryhackme/Challenges",
+    "Tools - Use - Manuals/JacktheRipper.md",
+    "Tools - Use - Manuals/Nmap.md",
+    "Tools - Use - Manuals/Linpeas.md",
+    "Tools - Use - Manuals/Enum4Linux.md",
+    "Welcome.md",
+    "Tools - Use - Manuals/Hydra.md",
+    "Tools - Use - Manuals/Gobuster.md",
+    "Tools - Use - Manuals/ffuf.md",
+    "Tools - Use - Manuals/Untitled.canvas",
+    "Tools - Use - Manuals",
+    "Tryhackme"
+  ]
+}
