@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yashwin@cyber-shell: ~</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap');
+
+        :root {
+            --terminal-green: #00FF41;
+            --terminal-dark-green: #003B00;
+            --bg-black: #000000;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: var(--terminal-green);
+            font-family: 'Fira Code', monospace;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        /* CRT Scanline Effect */
+        .crt::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        .crt::after {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: rgba(18, 16, 16, 0.1);
+            opacity: 0;
+            z-index: 2;
+            pointer-events: none;
+            animation: flicker 0.15s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.27861; }
+            5% { opacity: 0.34769; }
+            10% { opacity: 0.23604; }
+            15% { opacity: 0.347 la; }
+            20% { opacity: 0.23604; }
+            25% { opacity: 0.23604; }
+            30% { opacity: 0.34769; }
+            35% { opacity: 0.23604; }
+            40% { opacity: 0.23604; }
+            45% { opacity: 0.23604; }
+            50% { opacity: 0.34769; }
+            55% { opacity: 0.23604; }
+            60% { opacity: 0.23604; }
+            65% { opacity:, 0.23604; }
+            70% { opacity: 0.34769; }
+            75% { opacity: 0.23604; }
+            80% { opacity: 0.23604; }
+            85% { opacity: 0.23604; }
+            90% { opacity: 0.34769; }
+            95% { opacity: 0.23604; }
+            100% { opacity: 0.23604; }
+        }
+
+        .terminal-window {
+            position: relative;
+            z-index: 1;
+            height: 100vh;
+            width: 100vw;
+            padding: 2rem;
+            box-sizing: border-box;
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: var(--terminal-dark-green) transparent;
+        }
+
+        .terminal-window::-webkit-scrollbar {
+            width: 6px;
+        }
+        .terminal-window::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .terminal-window::-webkit-scrollbar-thumb {
+            background: var(--terminal-dark-green);
+            border-radius: 3px;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 1.2em;
+            background-color: var(--terminal-green);
+            vertical-align: middle;
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        .command-input {
+            background: transparent;
+            border: none;
+            color: var(--terminal-green);
+            font-family: 'Fira Code', monospace;
+            outline: none;
+            width: 100%;
+            caret-color: transparent;
+        }
+
+        .suggested-cmd {
+            cursor: pointer;
+            text-decoration: underline;
+            transition: color 0.2s;
+        }
+        .suggested-cmd:hover {
+            color: white;
+            background: var(--terminal-dark-green);
+        }
+    </style>
+</head>
+<body class="crt">
+
+    <div class="terminal-window" id="terminal">
+        <div id="output" class="space-y-2 mb-4">
+            <!-- Content will be dynamically injected here -->
+        </div>
+        
+        <div id="input-line" class="hidden flex items-center gap-2">
+            <span class="mono text-green-400">yashwin@cyber-shell:~$</span>
+            <input type="text" id="command-input" class="command-input" autofocus spellcheck="false" autocomplete="off">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
